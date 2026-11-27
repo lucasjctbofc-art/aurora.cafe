@@ -1,4 +1,3 @@
-(https://github.com/user-attachments/files/35519613/index.html)[Uploading inde<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
